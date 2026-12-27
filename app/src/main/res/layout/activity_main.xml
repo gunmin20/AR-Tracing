@@ -15,51 +15,6 @@
         android:layout_height="match_parent"
         android:alpha="0.5"/>
 
-    <!-- UI 영역 -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:layout_gravity="bottom"
-        android:padding="10dp"
-        android:background="#66000000">
-
-        <SeekBar
-            android:contentDescription="@string/image_opacity"
-            android:id="@+id/opacitySeek"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:progressTint="@color/controlbar"
-            android:thumbTint="@color/accent"
-            android:progressBackgroundTint="#444444"
-            android:max="100"
-            android:progress="50"/>
-
-        <Button
-            android:id="@+id/loadBtn"
-            android:text="@string/select_image"
-            android:textColor="@color/textColor"
-            android:backgroundTint="@color/accent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-    </LinearLayout>
-
-    <!-- 메뉴 버튼 -->
-    <androidx.appcompat.widget.AppCompatButton
-        android:id="@+id/menuBtn"
-        android:text="@string/menu_symbol"
-        android:padding="0dp"
-        android:contentDescription="@string/menu_label"
-        android:textSize="30sp"
-        android:textColor="#FFFFFF"
-        android:gravity="center"
-        android:background="@android:color/transparent"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_gravity="top|end"
-        android:layout_margin="10dp"/>
-
     <!-- 십자선 -->
     <View
         android:id="@+id/crosshairVertical"
@@ -76,5 +31,56 @@
         android:background="#88FFFFFF"
         android:layout_gravity="center"
         android:visibility="gone"/>
+
+    <FrameLayout
+        android:id="@+id/tracingControls"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- UI 영역 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="bottom"
+            android:padding="10dp"
+            android:background="#66000000">
+
+            <SeekBar
+                android:contentDescription="@string/image_opacity"
+                android:id="@+id/opacitySeek"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:progressTint="@color/controlbar"
+                android:thumbTint="@color/accent"
+                android:progressBackgroundTint="#444444"
+                android:max="100"
+                android:progress="50"/>
+
+            <Button
+                android:id="@+id/loadBtn"
+                android:text="@string/select_image"
+                android:textColor="@color/textColor"
+                android:backgroundTint="@color/accent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <!-- 메뉴 버튼 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/menuBtn"
+            android:text="@string/menu_symbol"
+            android:padding="0dp"
+            android:contentDescription="@string/menu_label"
+            android:textSize="30sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:background="@android:color/transparent"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="10dp"/>
+    </FrameLayout>
 
 </FrameLayout>
