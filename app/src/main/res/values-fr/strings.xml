@@ -1,0 +1,8 @@
+<resources>
+    <string name="select_image">Choisir une image</string>
+    <string name="lock">🔒 Verrouillage</string>
+    <string name="crosshair">🎯 Repères en croix</string>
+    <string name="menu_label">Menu</string>
+    <string name="image_opacity">Opacité de l’image</string>
+    <string name="camera_permission_required">Autorisez l’accès à la caméra dans les paramètres pour afficher l’aperçu.</string>
+</resources>

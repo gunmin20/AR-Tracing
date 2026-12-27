@@ -1,9 +1,9 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
         android:id="@+id/lock"
-        android:title="🔒 잠금"/>
+        android:title="@string/lock"/>
 
     <item
         android:id="@+id/crosshair"
-        android:title="🎯 십자선"/>
+        android:title="@string/crosshair"/>
 </menu>

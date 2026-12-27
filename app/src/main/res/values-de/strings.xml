@@ -1,0 +1,8 @@
+<resources>
+    <string name="select_image">Bild auswählen</string>
+    <string name="lock">🔒 Sperren</string>
+    <string name="crosshair">🎯 Fadenkreuz</string>
+    <string name="menu_label">Menü</string>
+    <string name="image_opacity">Deckkraft des Bildes</string>
+    <string name="camera_permission_required">Erlaube in den Einstellungen den Kamerazugriff, um die Vorschau zu sehen.</string>
+</resources>

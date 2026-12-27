@@ -1,0 +1,8 @@
+<resources>
+    <string name="select_image">Seleccionar imagen</string>
+    <string name="lock">🔒 Bloquear</string>
+    <string name="crosshair">🎯 Guías en cruz</string>
+    <string name="menu_label">Menú</string>
+    <string name="image_opacity">Opacidad de la imagen</string>
+    <string name="camera_permission_required">Permite el acceso a la cámara en Ajustes para ver la vista previa.</string>
+</resources>

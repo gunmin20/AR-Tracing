@@ -1,4 +1,10 @@
 <resources>
-    <string name="app_name">AR Tracing</string>
-    <string name="camera_permission_required">카메라 미리보기를 사용하려면 설정에서 카메라 권한을 허용해 주세요.</string>
+    <string name="app_name" translatable="false">AR Tracing</string>
+    <string name="menu_symbol" translatable="false">≡</string>
+    <string name="select_image">Select image</string>
+    <string name="lock">🔒 Lock</string>
+    <string name="crosshair">🎯 Crosshair</string>
+    <string name="menu_label">Menu</string>
+    <string name="image_opacity">Image opacity</string>
+    <string name="camera_permission_required">Allow camera access in Settings to see the live preview.</string>
 </resources>

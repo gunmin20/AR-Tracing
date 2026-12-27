@@ -25,6 +25,7 @@
         android:background="#66000000">
 
         <SeekBar
+            android:contentDescription="@string/image_opacity"
             android:id="@+id/opacitySeek"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -36,7 +37,7 @@
 
         <Button
             android:id="@+id/loadBtn"
-            android:text="이미지 선택"
+            android:text="@string/select_image"
             android:textColor="@color/textColor"
             android:backgroundTint="@color/accent"
             android:layout_width="match_parent"
@@ -47,7 +48,9 @@
     <!-- 메뉴 버튼 -->
     <androidx.appcompat.widget.AppCompatButton
         android:id="@+id/menuBtn"
-        android:text="≡"
+        android:text="@string/menu_symbol"
+        android:padding="0dp"
+        android:contentDescription="@string/menu_label"
         android:textSize="30sp"
         android:textColor="#FFFFFF"
         android:gravity="center"

@@ -1,0 +1,8 @@
+<resources>
+    <string name="select_image">选择图片</string>
+    <string name="lock">🔒 锁定</string>
+    <string name="crosshair">🎯 十字线</string>
+    <string name="menu_label">菜单</string>
+    <string name="image_opacity">图片不透明度</string>
+    <string name="camera_permission_required">请在设置中允许访问相机，以查看实时预览。</string>
+</resources>

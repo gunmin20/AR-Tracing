@@ -1,0 +1,8 @@
+<resources>
+    <string name="select_image">이미지 선택</string>
+    <string name="lock">🔒 잠금</string>
+    <string name="crosshair">🎯 십자선</string>
+    <string name="menu_label">메뉴</string>
+    <string name="image_opacity">이미지 불투명도</string>
+    <string name="camera_permission_required">카메라 미리보기를 사용하려면 설정에서 카메라 권한을 허용해 주세요.</string>
+</resources>
