@@ -40,15 +40,13 @@ Coloca el teléfono sobre el papel, selecciona una imagen y dibuja mirando la c�
 
 ## Inicio rápido
 
-> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
->
-> **Seleccionar imagen** · **Bloquear** · **Guías en cruz**
+> Estos pasos corresponden a la interfaz en español de la versión 1.1.0. La versión 1.0.0 solo está disponible en coreano.
 
 1. Fija el teléfono con la cámara trasera orientada hacia el papel.
-2. Pulsa 이미지 선택 (Seleccionar imagen) y elige una referencia.
+2. Pulsa **Seleccionar imagen** y elige una referencia.
 3. Mueve con un dedo y ajusta tamaño y ángulo con dos.
 4. Ajusta el control de opacidad.
-5. Activa 잠금 (Bloquear) en el menú superior derecho y, si lo necesitas, 십자선 (Guías en cruz).
+5. Activa **Bloquear** en el menú superior derecho y, si lo necesitas, **Guías en cruz**.
 
 El bloqueo solo impide los gestos de la imagen. Si mueves el teléfono o el papel, tendrás que volver a alinearlos.
 

@@ -40,15 +40,13 @@ Befestige das Smartphone über dem Papier, wähle ein Referenzbild und zeichne m
 
 ## Schnellstart
 
-> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
->
-> **Bild auswählen** · **Sperren** · **Fadenkreuz**
+> Diese Anleitung verwendet die deutschen Bezeichnungen aus v1.1.0. Version 1.0.0 ist nur auf Koreanisch verfügbar.
 
 1. Befestige das Smartphone mit der Rückkamera zum Papier.
-2. Tippe auf 이미지 선택 (Bild auswählen) und wähle eine Vorlage.
+2. Tippe auf **Bild auswählen** und wähle eine Vorlage.
 3. Verschiebe das Bild mit einem Finger und passe Größe und Winkel mit zwei Fingern an.
 4. Stelle die Deckkraft ein.
-5. Aktiviere im Menü oben rechts 잠금 (Sperren) und bei Bedarf 십자선 (Fadenkreuz).
+5. Aktiviere im Menü oben rechts **Sperren** und bei Bedarf **Fadenkreuz**.
 
 Die Sperre betrifft nur Bildgesten. Wenn Smartphone oder Papier bewegt werden, ist eine neue Ausrichtung erforderlich.
 

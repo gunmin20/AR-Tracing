@@ -40,15 +40,13 @@ Placez le téléphone au-dessus du papier, choisissez une image et dessinez en r
 
 ## Prise en main
 
-> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
->
-> **Choisir une image** · **Verrouillage** · **Repères en croix**
+> Ces étapes correspondent à l’interface française de la version 1.1.0. La version 1.0.0 est disponible uniquement en coréen.
 
 1. Fixez le téléphone, caméra arrière orientée vers le papier.
-2. Appuyez sur 이미지 선택 (Choisir une image) et sélectionnez une référence.
+2. Appuyez sur **Choisir une image** et sélectionnez une référence.
 3. Déplacez à un doigt et ajustez taille et angle à deux doigts.
 4. Réglez le curseur d’opacité.
-5. Dans le menu supérieur droit, activez 잠금 (Verrouillage) et, si nécessaire, 십자선 (Repères en croix).
+5. Dans le menu supérieur droit, activez **Verrouillage** et, si nécessaire, **Repères en croix**.
 
 Le verrouillage concerne uniquement les gestes sur l’image. Si le téléphone ou le papier bouge, réalignez l’image.
 

@@ -45,15 +45,13 @@ Unlike a screen-under-paper lightbox, the reference stays on your phone's displa
 
 ## Quick start
 
-> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
->
-> **Select image** · **Lock** · **Crosshair**
+> These steps use the English labels in v1.1.0. The v1.0.0 APK is available only in Korean.
 
 1. Mount or support your phone so its **rear camera faces your paper**.
-2. Tap **이미지 선택** (Select image) and choose a reference photo.
+2. Tap **Select image** and choose a reference photo.
 3. Use **one finger** to reposition the image; use **two fingers** to resize and rotate it.
 4. Adjust the **opacity slider** until the paper and reference are both visible.
-5. Open the small **top-right menu** and enable **잠금** (Lock). Toggle **십자선** (Crosshair) if you need alignment guides.
+5. Open the small **top-right menu** and enable **Lock**. Toggle **Crosshair** if you need alignment guides.
 
 The lock applies to the overlay gestures, not the camera or the physical paper. Moving the phone or paper will require realignment.
 
