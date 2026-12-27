@@ -99,6 +99,17 @@ class MainActivity : AppCompatActivity() {
         val crossV = findViewById<View>(R.id.crosshairVertical)
         val crossH = findViewById<View>(R.id.crosshairHorizontal)
 
+        val settings = getSharedPreferences("tracing", MODE_PRIVATE)
+        isLocked = settings.getBoolean("locked", false)
+        crosshairVisible = settings.getBoolean("crosshair", false)
+        fun updateGuides() {
+            crossV.visibility = if (crosshairVisible) View.VISIBLE else View.GONE
+            crossH.visibility = crossV.visibility
+        }
+        updateGuides()
+        seekBar.progress = settings.getInt("opacity", 50)
+        overlayImage.alpha = seekBar.progress / 100f
+
         overlayImage.scaleType = ImageView.ScaleType.MATRIX
         overlayImage.imageMatrix = matrix
 
@@ -112,6 +123,7 @@ class MainActivity : AppCompatActivity() {
         seekBar.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
             override fun onProgressChanged(seekBar: SeekBar?, progress: Int, fromUser: Boolean) {
                 overlayImage.alpha = progress / 100f
+                if (fromUser) settings.edit().putInt("opacity", progress).apply()
             }
             override fun onStartTrackingTouch(seekBar: SeekBar?) {}
             override fun onStopTrackingTouch(seekBar: SeekBar?) {}
@@ -121,6 +133,9 @@ class MainActivity : AppCompatActivity() {
         menuBtn.setOnClickListener {
             val popup = PopupMenu(this, menuBtn)
             popup.menuInflater.inflate(R.menu.menu_main, popup.menu)
+
+            popup.menu.findItem(R.id.lock).setCheckable(true).setChecked(isLocked)
+            popup.menu.findItem(R.id.crosshair).setCheckable(true).setChecked(crosshairVisible)
 
             popup.setOnMenuItemClickListener {
                 when (it.itemId) {
@@ -132,19 +147,15 @@ class MainActivity : AppCompatActivity() {
 
                     R.id.lock -> {
                         isLocked = !isLocked
+                        settings.edit().putBoolean("locked", isLocked).apply()
                         true
                     }
 
                     R.id.crosshair -> {
                         crosshairVisible = !crosshairVisible
 
-                        if (crosshairVisible) {
-                            crossV.visibility = View.VISIBLE
-                            crossH.visibility = View.VISIBLE
-                        } else {
-                            crossV.visibility = View.GONE
-                            crossH.visibility = View.GONE
-                        }
+                        updateGuides()
+                        settings.edit().putBoolean("crosshair", crosshairVisible).apply()
                         true
                     }
 
