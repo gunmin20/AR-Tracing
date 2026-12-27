@@ -34,6 +34,10 @@ Coloca el teléfono sobre el papel, selecciona una imagen y dibuja mirando la c�
 
 ## Inicio rápido
 
+> La versión compilada desde `main` usa el idioma del dispositivo o el inglés si ese idioma no está disponible. Los pasos incluyen los nombres en coreano de la versión 1.0.0.
+>
+> **Seleccionar imagen** · **Bloquear** · **Guías en cruz**
+
 1. Fija el teléfono con la cámara trasera orientada hacia el papel.
 2. Pulsa 이미지 선택 (Seleccionar imagen) y elige una referencia.
 3. Mueve con un dedo y ajusta tamaño y ángulo con dos.

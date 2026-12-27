@@ -34,6 +34,10 @@ Placez le téléphone au-dessus du papier, choisissez une image et dessinez en r
 
 ## Prise en main
 
+> La version compilée depuis `main` utilise la langue de votre appareil ou l’anglais si cette langue est indisponible. Les étapes reprennent les libellés coréens de la version 1.0.0.
+>
+> **Choisir une image** · **Verrouillage** · **Repères en croix**
+
 1. Fixez le téléphone, caméra arrière orientée vers le papier.
 2. Appuyez sur 이미지 선택 (Choisir une image) et sélectionnez une référence.
 3. Déplacez à un doigt et ajustez taille et angle à deux doigts.

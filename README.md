@@ -39,6 +39,10 @@ Unlike a screen-under-paper lightbox, the reference stays on your phone's displa
 
 ## Quick start
 
+> Builds from `main` follow the device language and fall back to English. The steps below use the Korean labels from v1.0.0.
+>
+> **Select image** · **Lock** · **Crosshair**
+
 1. Mount or support your phone so its **rear camera faces your paper**.
 2. Tap **이미지 선택** (Select image) and choose a reference photo.
 3. Use **one finger** to reposition the image; use **two fingers** to resize and rotate it.

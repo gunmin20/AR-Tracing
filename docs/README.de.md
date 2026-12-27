@@ -34,6 +34,10 @@ Befestige das Smartphone über dem Papier, wähle ein Referenzbild und zeichne m
 
 ## Schnellstart
 
+> Die aus `main` erstellte App verwendet die Gerätesprache und bei fehlender Übersetzung Englisch. Die Anleitung enthält die koreanischen Bezeichnungen aus Version 1.0.0.
+>
+> **Bild auswählen** · **Sperren** · **Fadenkreuz**
+
 1. Befestige das Smartphone mit der Rückkamera zum Papier.
 2. Tippe auf 이미지 선택 (Bild auswählen) und wähle eine Vorlage.
 3. Verschiebe das Bild mit einem Finger und passe Größe und Winkel mit zwei Fingern an.
