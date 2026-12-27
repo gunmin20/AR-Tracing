@@ -5,4 +5,6 @@
     <string name="menu_label">メニュー</string>
     <string name="image_opacity">画像の不透明度</string>
     <string name="camera_permission_required">プレビューを表示するには、設定でカメラへのアクセスを許可してください。</string>
+    <string name="language">言語</string>
+    <string name="system_default">システムのデフォルト</string>
 </resources>

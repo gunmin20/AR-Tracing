@@ -5,4 +5,6 @@
     <string name="menu_label">Menú</string>
     <string name="image_opacity">Opacidad de la imagen</string>
     <string name="camera_permission_required">Permite el acceso a la cámara en Ajustes para ver la vista previa.</string>
+    <string name="language">Idioma</string>
+    <string name="system_default">Idioma del sistema</string>
 </resources>

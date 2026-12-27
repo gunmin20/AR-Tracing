@@ -5,4 +5,6 @@
     <string name="menu_label">Menü</string>
     <string name="image_opacity">Deckkraft des Bildes</string>
     <string name="camera_permission_required">Erlaube in den Einstellungen den Kamerazugriff, um die Vorschau zu sehen.</string>
+    <string name="language">Sprache</string>
+    <string name="system_default">Systemsprache</string>
 </resources>

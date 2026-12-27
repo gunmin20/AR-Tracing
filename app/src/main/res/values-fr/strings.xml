@@ -5,4 +5,6 @@
     <string name="menu_label">Menu</string>
     <string name="image_opacity">Opacité de l’image</string>
     <string name="camera_permission_required">Autorisez l’accès à la caméra dans les paramètres pour afficher l’aperçu.</string>
+    <string name="language">Langue</string>
+    <string name="system_default">Langue du système</string>
 </resources>

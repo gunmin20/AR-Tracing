@@ -7,4 +7,6 @@
     <string name="menu_label">Menu</string>
     <string name="image_opacity">Image opacity</string>
     <string name="camera_permission_required">Allow camera access in Settings to see the live preview.</string>
+    <string name="language">Language</string>
+    <string name="system_default">System default</string>
 </resources>

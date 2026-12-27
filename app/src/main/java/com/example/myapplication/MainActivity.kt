@@ -1,5 +1,9 @@
 package com.example.myapplication
 
+import android.content.res.Configuration
+import androidx.appcompat.app.AlertDialog
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -45,6 +49,29 @@ class MainActivity : AppCompatActivity() {
 
     private var isLocked = false
     private var crosshairVisible = false
+
+    // Refresh only localized controls so changing language preserves the camera and matrix.
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        findViewById<Button>(R.id.loadBtn).setText(R.string.select_image)
+        findViewById<View>(R.id.menuBtn).contentDescription = getString(R.string.menu_label)
+        findViewById<View>(R.id.opacitySeek).contentDescription = getString(R.string.image_opacity)
+    }
+
+    private fun chooseLanguage() {
+        val tags = listOf("", "en", "ko", "zh-Hans", "zh-Hant", "ja", "es", "fr", "de")
+        val names = arrayOf(getString(R.string.system_default), "English", "한국어",
+            "简体中文", "繁體中文", "日本語", "Español", "Français", "Deutsch")
+        val current = AppCompatDelegate.getApplicationLocales().toLanguageTags().substringBefore(',')
+        AlertDialog.Builder(this)
+            .setTitle(R.string.language)
+            .setSingleChoiceItems(names, tags.indexOf(current)) { dialog, index ->
+                dialog.dismiss()
+                AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(tags[index]))
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -97,6 +124,11 @@ class MainActivity : AppCompatActivity() {
 
             popup.setOnMenuItemClickListener {
                 when (it.itemId) {
+
+                    R.id.language -> {
+                        chooseLanguage()
+                        true
+                    }
 
                     R.id.lock -> {
                         isLocked = !isLocked

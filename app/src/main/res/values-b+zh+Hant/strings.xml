@@ -5,4 +5,6 @@
     <string name="menu_label">選單</string>
     <string name="image_opacity">圖片不透明度</string>
     <string name="camera_permission_required">請在設定中允許使用相機，以查看即時預覽。</string>
+    <string name="language">語言</string>
+    <string name="system_default">跟隨系統</string>
 </resources>
