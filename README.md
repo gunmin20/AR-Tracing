@@ -13,6 +13,8 @@ An Android drawing reference tool that places a movable, semi-transparent image 
 [![Release](https://img.shields.io/github/v/release/gunmin20/AR-Tracing?style=flat-square)](https://github.com/gunmin20/AR-Tracing/releases/latest)
 [![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=flat-square)](#license)
 
+**English** · [한국어](docs/README.ko.md) · [简体中文](docs/README.zh-CN.md) · [繁體中文](docs/README.zh-TW.md) · [日本語](docs/README.ja.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md)
+
 **[Download APK](https://github.com/gunmin20/AR-Tracing/releases/latest)** · **[Report an issue](https://github.com/gunmin20/AR-Tracing/issues)**
 
 </div>
