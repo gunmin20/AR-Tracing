@@ -1,49 +1,115 @@
-<img src="app/src/main/ic_launcher-playstore.png" width="96" alt="AR Tracing 아이콘">
+<div align="center">
+
+<img src="app/src/main/ic_launcher-playstore.png" width="112" alt="AR Tracing app icon">
 
 # AR Tracing
 
-그림 연습할 때 쓰려고 만든 Android 앱입니다. 카메라 화면 위에 참고 이미지를 띄워 놓고, 화면을 보면서 종이에 따라 그릴 수 있습니다.
+**Trace on paper. Use your phone as a guide.**
 
-[APK 다운로드](https://github.com/gunmin20/AR-Tracing/releases/latest) · [문제 제보](https://github.com/gunmin20/AR-Tracing/issues/new?template=bug_report.md)
+An Android drawing reference tool that places a movable, semi-transparent image over a live camera preview.
 
-## 설치
+[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](#requirements)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](#development)
+[![Release](https://img.shields.io/github/v/release/gunmin20/AR-Tracing?style=flat-square)](https://github.com/gunmin20/AR-Tracing/releases/latest)
+[![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=flat-square)](#license)
 
-Android 7.0 이상, 후면 카메라가 있는 기기에서 사용할 수 있습니다.
+**[Download APK](https://github.com/gunmin20/AR-Tracing/releases/latest)** · **[Report an issue](https://github.com/gunmin20/AR-Tracing/issues)**
 
-릴리스 페이지의 **Assets**에서 `.apk` 파일을 받아 설치하면 됩니다. 설치가 차단되면 다운로드한 앱의 ‘알 수 없는 앱 설치’를 허용해 주세요. 처음 실행할 때 카메라 권한도 필요합니다.
+</div>
 
-`SHA256SUMS.txt`는 파일 확인용 체크섬입니다. 앱을 설치할 때는 APK만 받으면 됩니다.
+## What is AR Tracing?
 
-## 사용법
+AR Tracing is a simple Android app built for drawing practice with **real paper**. Place your phone above the paper, choose a reference image, and use the live camera view to align the image with what you are drawing.
 
-1. 휴대폰을 거치대에 고정하고 카메라가 종이를 비추도록 놓습니다.
-2. **이미지 선택**을 눌러 따라 그릴 이미지를 불러옵니다.
-3. 한 손가락으로 위치를 옮기고, 두 손가락으로 크기와 각도를 조절합니다.
-4. 하단 슬라이더로 투명도를 맞춥니다.
-5. 오른쪽 위 메뉴에서 **잠금**을 켜고 그리면 됩니다.
+Unlike a screen-under-paper lightbox, the reference stays on your phone's display. It is a **camera overlay**, not a projector or an environment-tracking AR system.
 
-같은 메뉴에서 **십자선**을 켜거나 끌 수 있습니다. 잠금을 다시 누르면 이미지를 움직일 수 있습니다.
+## Features
 
-잠금은 이미지 터치 조작만 막습니다. 휴대폰이나 종이가 움직이면 위치를 다시 맞춰야 합니다. 종이에 빛을 쏘는 프로젝터나 공간을 추적하는 방식은 아닙니다.
+| Feature | Description |
+| --- | --- |
+| Live camera preview | View your paper through the phone's rear camera. |
+| Image overlay | Select an image stored on your device and display it over the preview. |
+| Move, zoom and rotate | Drag with one finger; use two fingers to scale and rotate. |
+| Opacity control | Adjust how clearly the reference appears over the camera feed. |
+| Centered import | Newly selected images start fitted and centered on the display. |
+| Lock | Prevent accidental image movement and transformation while drawing. |
+| Crosshair | Toggle centered horizontal and vertical guide lines. |
 
-## 참고
+## Quick start
 
-- 화면을 회전하거나 앱을 다시 열면 이미지와 조정 상태가 초기화됩니다.
-- 사진 촬영, 그림 저장, 자동 윤곽선 추출은 지원하지 않습니다.
-- 카메라 권한은 미리보기에 사용합니다. 앱에 인터넷 권한은 없으며, 선택한 이미지를 업로드하지 않습니다.
-- 기기에 저장된 이미지를 사용하면 인터넷 연결 없이 쓸 수 있습니다.
-- 이번에 배포한 `v1.0.0` APK는 빌드와 서명 검증을 마쳤지만, 실기기 테스트는 아직 하지 않았습니다.
+1. Mount or support your phone so its **rear camera faces your paper**.
+2. Tap **이미지 선택** (Select image) and choose a reference photo.
+3. Use **one finger** to reposition the image; use **two fingers** to resize and rotate it.
+4. Adjust the **opacity slider** until the paper and reference are both visible.
+5. Open the small **top-right menu** and enable **잠금** (Lock). Toggle **십자선** (Crosshair) if you need alignment guides.
 
-카메라가 안 나오면 휴대폰 설정에서 카메라 권한을 확인해 주세요. 이전 개발용 APK와 서명이 달라 설치되지 않는 경우에는 기존 앱을 삭제한 뒤 설치해야 합니다. 이때 기존 앱 데이터도 삭제될 수 있습니다.
+The lock applies to the overlay gestures, not the camera or the physical paper. Moving the phone or paper will require realignment.
 
-문제가 있으면 [Issues](https://github.com/gunmin20/AR-Tracing/issues)에 기기명, Android 버전, 앱 버전과 문제가 생긴 상황을 남겨 주세요.
+## Requirements
 
-## 개발
+- Android **7.0 (API 24)** or newer
+- A device with a **rear camera**
+- Camera permission at first launch
+- A phone stand or other stable support is recommended
 
-Kotlin, Android Views(XML), CameraX를 사용했습니다.
+The app can work offline with locally stored reference images. The Android manifest does not request internet permission.
 
-- [개발 환경 및 빌드](docs/DEVELOPMENT.md)
-- [APK 서명 및 배포](docs/RELEASING.md)
-- [변경 기록](CHANGELOG.md)
+## Installation
 
-별도의 오픈소스 라이선스는 아직 지정하지 않았습니다.
+1. Open **[Latest release](https://github.com/gunmin20/AR-Tracing/releases/latest)**.
+2. Under **Assets**, download the `.apk` file.
+3. Open the APK on your phone and allow installation from that source if Android prompts you.
+4. Launch AR Tracing and grant camera access.
+
+`SHA256SUMS.txt` in the release assets can be used to verify the downloaded file.
+
+> **Updating from a developer build:** An APK signed with a different key may fail to install over your existing copy. You may need to uninstall the old app first, which can remove its local data.
+
+## How it works
+
+```text
+Rear camera ──> CameraX PreviewView
+                           │
+Selected image ──> ImageView + Matrix (move / scale / rotate)
+                           │
+                 Opacity + lock + crosshair controls
+                           │
+                    On-screen tracing guide
+```
+
+The overlay is drawn on the phone display; it is not automatically anchored to the paper. This app does **not** currently offer camera capture, drawing export or automatic edge extraction.
+
+Image placement and related UI state may reset when the app is restarted or the screen orientation changes.
+
+## Development
+
+Built with **Kotlin**, **Android Views (XML)** and **CameraX**.
+
+```bash
+git clone https://github.com/gunmin20/AR-Tracing.git
+cd AR-Tracing
+```
+
+Open the project in Android Studio and sync Gradle. For local verification on Windows:
+
+```powershell
+.\gradlew.bat :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
+```
+
+Debug APK output: `app/build/outputs/apk/debug/app-debug.apk`
+
+The existing tests do not fully exercise real-device camera or gesture behavior. See the development guide for toolchain versions and verification notes.
+
+**Documentation:** [Development](docs/DEVELOPMENT.md) · [Release/signing](docs/RELEASING.md) · [Changelog](CHANGELOG.md)
+
+## Privacy & limitations
+
+Camera access is used for the live preview. The app does not request internet access and does not upload selected photos. Images are selected from local device storage.
+
+The `v1.0.0` release APK passed build and signing checks; the repository's release notes state that on-device testing of that distributed APK has **not** yet been completed. Your experience can vary by device.
+
+If something does not work, [open an issue](https://github.com/gunmin20/AR-Tracing/issues) with your device model, Android version, app version and steps to reproduce.
+
+## License
+
+**No open-source license has been specified for this repository yet.** The source is visible on GitHub, but reuse and redistribution permissions have not been granted through a license file.
