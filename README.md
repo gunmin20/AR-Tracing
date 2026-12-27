@@ -19,6 +19,12 @@ An Android drawing reference tool that places a movable, semi-transparent image 
 
 </div>
 
+## v1.1.0 on `main` (unreleased)
+
+Open **≡ → Language** to choose one of eight languages. **System default** follows your device, with English as the fallback.
+
+The app remembers language, opacity, lock and crosshair settings. Check marks show active options. Controls stay clear of system bars.
+
 ## What is AR Tracing?
 
 AR Tracing is a simple Android app built for drawing practice with **real paper**. Place your phone above the paper, choose a reference image, and use the live camera view to align the image with what you are drawing.
@@ -39,7 +45,7 @@ Unlike a screen-under-paper lightbox, the reference stays on your phone's displa
 
 ## Quick start
 
-> Builds from `main` follow the device language and fall back to English. The steps below use the Korean labels from v1.0.0.
+> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
 >
 > **Select image** · **Lock** · **Crosshair**
 
@@ -85,7 +91,7 @@ Selected image ──> ImageView + Matrix (move / scale / rotate)
 
 The overlay is drawn on the phone display; it is not automatically anchored to the paper. This app does **not** currently offer camera capture, drawing export or automatic edge extraction.
 
-Image placement and related UI state may reset when the app is restarted or the screen orientation changes.
+The reference image and its placement may reset after a restart or screen rotation.
 
 ## Development
 

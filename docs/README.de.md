@@ -18,6 +18,12 @@ Eine Android-App, die ein verschiebbares, halbtransparentes Referenzbild über d
 
 </div>
 
+## v1.1.0 auf `main` (noch nicht veröffentlicht)
+
+Unter **≡ → Sprache** stehen acht Sprachen zur Auswahl. Bei **Systemsprache** verwendet die App Englisch, wenn sie die Gerätesprache nicht unterstützt.
+
+Die App speichert Sprache, Deckkraft, Sperre und Fadenkreuz. Häkchen zeigen aktive Optionen an. Die Bedienelemente lassen Platz für die Systemleisten.
+
 ## Was ist AR Tracing?
 
 Befestige das Smartphone über dem Papier, wähle ein Referenzbild und zeichne mithilfe der Kameraansicht. Es handelt sich um eine Kameraüberlagerung, nicht um einen Projektor oder ein AR-System mit räumlicher Verfolgung.
@@ -34,7 +40,7 @@ Befestige das Smartphone über dem Papier, wähle ein Referenzbild und zeichne m
 
 ## Schnellstart
 
-> Die aus `main` erstellte App verwendet die Gerätesprache und bei fehlender Übersetzung Englisch. Die Anleitung enthält die koreanischen Bezeichnungen aus Version 1.0.0.
+> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
 >
 > **Bild auswählen** · **Sperren** · **Fadenkreuz**
 
@@ -56,7 +62,7 @@ Lade die APK unter Assets der neuesten Version herunter, installiere sie und ert
 
 ## Funktionsweise und Grenzen
 
-CameraX liefert die Vorschau; ImageView und Matrix zeigen das Bild an. Es wird nicht automatisch am Papier verankert. Fotoaufnahme, Zeichnungsexport und automatische Konturerkennung werden nicht unterstützt. Neustart oder Bildschirmdrehung können den Zustand zurücksetzen.
+CameraX liefert die Vorschau; ImageView und Matrix zeigen das Bild an. Es wird nicht automatisch am Papier verankert. Fotoaufnahme, Zeichnungsexport und automatische Konturerkennung werden nicht unterstützt. Beim Neustart der App oder Drehen des Bildschirms können Vorlage und Position verloren gehen.
 
 ## Entwicklung
 

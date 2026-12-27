@@ -18,6 +18,12 @@ Una aplicación Android que superpone una imagen de referencia semitransparente 
 
 </div>
 
+## v1.1.0 en `main` (sin publicar)
+
+En **≡ → Idioma**, elige entre ocho idiomas. **Idioma del sistema** usa el inglés si el idioma del dispositivo no está disponible.
+
+La aplicación guarda el idioma, la opacidad, el bloqueo y las guías en cruz. Una marca indica las opciones activas. Los controles dejan espacio para las barras del sistema.
+
 ## ¿Qué es AR Tracing?
 
 Coloca el teléfono sobre el papel, selecciona una imagen y dibuja mirando la cámara. Es una superposición de cámara, no un proyector ni un sistema de realidad aumentada con seguimiento espacial.
@@ -34,7 +40,7 @@ Coloca el teléfono sobre el papel, selecciona una imagen y dibuja mirando la c�
 
 ## Inicio rápido
 
-> La versión compilada desde `main` usa el idioma del dispositivo o el inglés si ese idioma no está disponible. Los pasos incluyen los nombres en coreano de la versión 1.0.0.
+> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
 >
 > **Seleccionar imagen** · **Bloquear** · **Guías en cruz**
 
@@ -56,7 +62,7 @@ Descarga el APK de Assets en la última versión, instálalo y concede permiso d
 
 ## Funcionamiento y límites
 
-CameraX proporciona la vista previa; ImageView y Matrix muestran la imagen. No se ancla automáticamente al papel. No admite captura de fotos, exportación de dibujos ni extracción automática de contornos. Reiniciar la aplicación o girar la pantalla puede restablecer el estado.
+CameraX proporciona la vista previa; ImageView y Matrix muestran la imagen. No se ancla automáticamente al papel. No admite captura de fotos, exportación de dibujos ni extracción automática de contornos. Al reiniciar la aplicación o girar la pantalla se pueden perder la imagen y su posición.
 
 ## Desarrollo
 

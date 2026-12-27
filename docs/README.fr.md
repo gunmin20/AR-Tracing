@@ -18,6 +18,12 @@ Une application Android qui superpose une image de référence semi-transparente
 
 </div>
 
+## v1.1.0 sur `main` (non publiée)
+
+Dans **≡ → Langue**, choisissez parmi huit langues. **Langue du système** utilise l’anglais si la langue de l’appareil est indisponible.
+
+L’application mémorise la langue, l’opacité, le verrouillage et les repères en croix. Une coche indique les options actives. Les commandes laissent la place aux barres système.
+
 ## Qu’est-ce qu’AR Tracing ?
 
 Placez le téléphone au-dessus du papier, choisissez une image et dessinez en regardant la caméra. Il s’agit d’une superposition vidéo, non d’un projecteur ni d’un système de réalité augmentée avec suivi spatial.
@@ -34,7 +40,7 @@ Placez le téléphone au-dessus du papier, choisissez une image et dessinez en r
 
 ## Prise en main
 
-> La version compilée depuis `main` utilise la langue de votre appareil ou l’anglais si cette langue est indisponible. Les étapes reprennent les libellés coréens de la version 1.0.0.
+> **v1.0.0** · 이미지 선택 · 잠금 · 십자선
 >
 > **Choisir une image** · **Verrouillage** · **Repères en croix**
 
@@ -56,7 +62,7 @@ Téléchargez l’APK dans Assets de la dernière version, installez-le et autor
 
 ## Fonctionnement et limites
 
-CameraX fournit l’aperçu ; ImageView et Matrix affichent l’image. Celle-ci n’est pas ancrée automatiquement au papier. La capture photo, l’export du dessin et l’extraction automatique des contours ne sont pas pris en charge. Le redémarrage ou la rotation de l’écran peut réinitialiser l’état.
+CameraX fournit l’aperçu ; ImageView et Matrix affichent l’image. Celle-ci n’est pas ancrée automatiquement au papier. La capture photo, l’export du dessin et l’extraction automatique des contours ne sont pas pris en charge. Un redémarrage de l’application ou une rotation de l’écran peut effacer l’image de référence et sa position.
 
 ## Développement
 
